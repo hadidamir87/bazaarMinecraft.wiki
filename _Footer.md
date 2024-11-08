@@ -1,6 +1,6 @@
 # database
 ## result of researches
--mongodb
- -some times
+_mongodb
+ _some times
 -mysql
  -some times
