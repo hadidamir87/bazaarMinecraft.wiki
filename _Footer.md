@@ -1,3 +1,3 @@
 # database
-## ****result of researches
+## result of researches
 
