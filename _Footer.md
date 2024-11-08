@@ -1,6 +1,6 @@
 # database
 ## result of researches
 ****mongodb
- _some times
--mysql
- -some times
+ __some times
+`mysql`
+ [database](www.google.com)some times
